@@ -1,9 +1,6 @@
-vless://4dad12f6-2e17-4578-90d0-2111db0f9404@aisplay.ais.co.th:80?type=ws&security=none&path=%2Fpro&host=d3m1rd0rqz4xie.cloudfront.net#TH%20-%20zhuhai.uk
-vless://bbeb1d86-f4a6-46c3-adcb-e67290d95ad7@node1.565651.xyz:2053?type=tcp&security=reality&sni=www.cloudflare.com&flow=xtls-rprx-vision&pbk=zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM&sid=4cec9735d61bb53e&fp=chrome#JP%20-%20zhuhai.uk%2004
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.119.127:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.83:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.56:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@202.50.253.74:19999#%F0%9F%87%AE%F0%9F%87%B9%20%E6%84%8F%E5%A4%A7%E5%88%A9%20%7C%20ITA
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.33.153:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.65.214:443#%F0%9F%87%A9%F0%9F%87%AA%20%E5%BE%B7%E5%9B%BD%20%7C%20DEU
-vless://3617be38-4e8f-4f46-bbc1-4e262c562653@196.240.5.36:443?&security=tls&fp=firefox&alpn=h2&sni=3617be38.ferrin.uk&type=xhttp#%E5%A1%9E%E8%88%8C%E5%B0%94+V2CROSS.COM
+vless://e818a20d-9bcd-4744-9061-ca51b9c8aeea@columbia.edu:443?security=tls&type=ws&path=%2F&host=wallweb-4ez.pages.dev&packetEncoding=xudp&sni=wallweb-4ez.pages.dev&fp=chrome#%F0%9F%87%A9%F0%9F%87%AADE_13%7C2.9MB%2Fs
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@202.50.253.88:52014?security=reality&type=tcp&packetEncoding=none&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#%F0%9F%87%AE%F0%9F%87%B9IT_6%7C3.6MB%2Fs
+vless://bbeb1d86-f4a6-46c3-adcb-e67290d95ad7@129.225.216.246:2053?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=4cec9735d61bb53e&pbk=zRYILDpfkddIbXYu10kE3d-NouoDNvQR_Rq9UPx-lyM&encryption=none#%F0%9F%87%AF%F0%9F%87%B5JP_3%7C2.2MB%2Fs
