@@ -1,0 +1,36 @@
+{
+  "run_id": "2026-12-31_1330",
+  "synced_at": "2026-12-31T13:30:29+08:00",
+  "core_count": 9,
+  "summary": {
+    "mode": "fast_keepalive",
+    "target": 40,
+    "core_tested": 0,
+    "core_survivors": 0,
+    "topup_tested": 834,
+    "topup_rounds": 2,
+    "total_passed": 9,
+    "us_nodes": 0,
+    "avg_delay": 904.5,
+    "min_delay": 439,
+    "max_delay": 1321,
+    "proto_breakdown": {
+      "shadowsocks": 2,
+      "vless": 4
+    },
+    "db_nodes": 9,
+    "db_dups_removed": 0,
+    "time_budget": 1800,
+    "core_time_limited": false,
+    "elapsed_sec": 658,
+    "within_budget": true,
+    "min_floor": 5,
+    "floor_target_met": true,
+    "floor_rounds": 0,
+    "floor_extra_sec": 0,
+    "merged_staged_verified": 3,
+    "merged_at": "2026-12-31 12:02:00"
+  },
+  "report_md": "daily/2026-12-31_1330.md",
+  "snapshot_json": "daily/2026-12-31_1330.json"
+}
